@@ -1,0 +1,9 @@
+# /Khan Events Planner/
+
+Canonical Origin: https://haseeb-demo.github.io/khan-events-planner
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/khan-events-planner/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/khan-events-planner/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/khan-events-planner/robots.txt): Crawler rules and permissions.
